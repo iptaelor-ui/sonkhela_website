@@ -18,7 +18,7 @@ export default function LoanCalculator() {
   const total = amount + interest;
 
   return (
-    <section className="bg-white py-24">
+    <section className="bg-white py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-6">
 
         {/* Heading */}
@@ -37,7 +37,7 @@ export default function LoanCalculator() {
         </div>
 
         {/* Calculator */}
-        <div className="grid gap-10 rounded-3xl bg-[#F8FAFC] p-10 shadow-lg md:grid-cols-2">
+        <div className="grid gap-8 rounded-3xl bg-[#F8FAFC] p-6 shadow-lg md:grid-cols-2 md:gap-10 md:p-10">
 
           {/* Left Side */}
           <div>
@@ -68,6 +68,12 @@ export default function LoanCalculator() {
               <option value="3">3 Weeks (30%)</option>
               <option value="4">4 Weeks (40%)</option>
             </select>
+
+            <ul className="mt-8 space-y-3 text-sm text-gray-600">
+              <li className="flex gap-2"><span className="font-bold text-[#F97316]">✓</span>The longer you borrow, the higher the rate, so pick the shortest period that works for you.</li>
+              <li className="flex gap-2"><span className="font-bold text-[#F97316]">✓</span>Your collateral is valued before approval.</li>
+              <li className="flex gap-2"><span className="font-bold text-[#F97316]">✓</span>Your final amount and due date are confirmed in your signed agreement.</li>
+            </ul>
 
           </div>
 

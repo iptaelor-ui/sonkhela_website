@@ -51,7 +51,7 @@ export default function Features() {
   return (
     <section
       id="loan-products"
-      className="bg-[#F8FAFC] py-24 scroll-mt-24"
+      className="bg-[#F8FAFC] py-16 md:py-24 scroll-mt-24"
     >
       <div className="mx-auto max-w-7xl px-6">
 
