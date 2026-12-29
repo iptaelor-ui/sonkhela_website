@@ -114,7 +114,7 @@ export default async function Footer() {
             © {new Date().getFullYear()} {name}. All rights reserved.
           </p>
           <p>
-            Serving UNZA · Mulungushi · UNILUS · NIPA · Lusaka
+            Serving individuals and businesses across Lusaka
           </p>
         </div>
       </div>

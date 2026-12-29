@@ -1,10 +1,9 @@
-import { BadgeCheck, Lock, Percent, MapPin, IdCard, Smartphone, Laptop } from "lucide-react";
+import { BadgeCheck, Lock, Percent, IdCard, Smartphone, Laptop } from "lucide-react";
 
 const reasons = [
   { icon: BadgeCheck, title: "PACRA registered", text: "A registered Zambian microfinance business, not an informal lender." },
   { icon: Percent, title: "Clear rates", text: "You see the full interest before you apply. No surprises in your agreement." },
   { icon: Lock, title: "Your item kept safe", text: "Collateral is stored securely and handed back when you finish paying." },
-  { icon: MapPin, title: "Close to campus", text: "Serving students and staff at UNZA, Mulungushi, UNILUS, NIPA and across Lusaka." },
 ];
 
 const needs = [
@@ -20,7 +19,7 @@ export default function WhySonkhela() {
         <div className="lg:col-span-3">
           <p className="font-semibold uppercase tracking-[0.3em] text-[#F97316]">Why Sonkhela</p>
           <h2 className="mt-3 text-3xl font-extrabold text-[#0B1F4D] md:text-4xl">A lender you can trust</h2>
-          <div className="mt-8 grid gap-5 sm:grid-cols-2">
+          <div className="mt-8 grid gap-6">
             {reasons.map((r) => (
               <div key={r.title} className="flex gap-4">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#0B1F4D] text-white"><r.icon size={20} /></div>
