@@ -40,7 +40,7 @@ export default async function Footer() {
           <p className="mt-3 leading-7 text-gray-300">{tagline}</p>
           <p className="mt-5 text-sm leading-6 text-gray-400">
             A PACRA-registered microfinance business providing fast,
-            collateral-backed loans across Lusaka, Zambia.
+            collateral-backed loans across Lusaka &amp; Zambia at large.
           </p>
         </div>
 
@@ -114,7 +114,7 @@ export default async function Footer() {
             © {new Date().getFullYear()} {name}. All rights reserved.
           </p>
           <p>
-            Serving UNZA · Mulungushi · UNILUS · NIPA · Lusaka
+            Serving individuals and businesses across Lusaka &amp; Zambia at large
           </p>
         </div>
       </div>

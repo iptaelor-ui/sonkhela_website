@@ -35,8 +35,8 @@ export default function AboutPage() {
             <p className="leading-8 text-gray-700">
               We started on campus, lending to students the banks ignore.
               Today Sonkhela is a <strong>PACRA-registered</strong> lending
-              business serving UNZA, Mulungushi, UNILUS, NIPA and communities
-              across Lusaka.
+              business serving individuals, students and businesses across
+              Lusaka &amp; Zambia at large.
             </p>
             <p className="mt-5 leading-8 text-gray-700">
               The model is simple: your phone, laptop, or other valuable item

@@ -49,7 +49,7 @@ export default async function InvestPage() {
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-gray-300">
               Every kwacha invested with Sonkhela helps fund students, marketeers and working
-              people across Lusaka. Meet our investors and see what&apos;s open right now.
+              people across Lusaka &amp; Zambia at large. Meet our investors and see what&apos;s open right now.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <a href="#openings" className="rounded-xl bg-[#F97316] px-8 py-3 font-semibold text-white transition hover:bg-[#EA580C]">

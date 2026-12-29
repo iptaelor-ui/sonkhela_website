@@ -113,7 +113,7 @@ export default async function ContactPage() {
               <h3 className="text-xl font-bold text-[#0B1F4D]">Location</h3>
               <p className="mt-2 font-semibold text-gray-700">{address}</p>
               <p className="mt-1 text-sm text-gray-500">
-                Serving UNZA, Mulungushi, UNILUS & NIPA
+                Serving individuals and businesses across Lusaka &amp; Zambia at large
               </p>
             </div>
           </div>
